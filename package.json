@@ -1,0 +1,13 @@
+{
+  "name": "job-finder-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Job Finder Fullstack Application",
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  }
+}

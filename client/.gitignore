@@ -1,0 +1,5 @@
+# Author: Kanak
+node_modules/
+dist/
+.env
+*.log
